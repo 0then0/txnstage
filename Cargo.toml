@@ -12,7 +12,7 @@ categories = ["database", "development-tools", "command-line-utilities"]
 [dependencies]
 axum = "0.8"
 tokio = { version = "1", features = ["full"] }
-rusqlite = { version = "0.41.1", features = ["bundled", "limits"] }
+rusqlite = { version = "0.43.0", features = ["bundled", "limits"] }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 tempfile = "3"
